@@ -117,7 +117,7 @@ Do **not** bind `www` as a second Worker Custom Domain instead. It would serve d
 
 ## Telemetry
 
-`js/faro.js` (adapted from `grafana-faro-proxy/client/faro-init.js`) reports as app `landing` via `grafana.michaellamb.dev/faro-proxy?app=landing`. The proxy side (token env, `ALLOWED_ORIGINS`) is already provisioned in `~/Workspace/grafana-faro-proxy`. Note: the `*.pages.dev` preview origin is NOT allowlisted — Faro CORS rejections on pages.dev are expected, not a bug.
+`js/faro.js` (adapted from `grafana-faro-proxy/client/faro-init.js`) reports as app `landing` via `grafana.michaellamb.dev/faro-proxy?app=landing`. The proxy side (token env, `ALLOWED_ORIGINS`) is already provisioned in `~/Workspace/grafana-faro-proxy`. Note: the `*.workers.dev` preview origin is NOT allowlisted — Faro CORS rejections on workers.dev are expected, not a bug.
 
 ## Deploy
 
